@@ -1,0 +1,20 @@
+{
+  "dataset_hash": "e3962cc3e4e5094656b5b798aafeb9cc19481a06450ae2967b94cc183598fbf8",
+  "size": {
+    "calibration": 32,
+    "test": 40,
+    "cache_calibration": 8,
+    "cache_test": 16
+  },
+  "small_model": "qwen2.5:1.5b-instruct",
+  "big_model": "qwen2.5:7b-instruct",
+  "pilot": false,
+  "model_digests": {
+    "qwen2.5:1.5b-instruct": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "qwen2.5:7b-instruct": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "nomic-embed-text": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+  },
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "processor": "",
+  "cpu_count": 8
+}

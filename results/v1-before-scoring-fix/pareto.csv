@@ -1,0 +1,22 @@
+experiment,configuration,accuracy,latency_mean_s,pareto_within_experiment
+routing,always_small,0.525,3.049047147858073,1
+routing,always_big,0.75,36.96151716752356,1
+routing,random,0.675,16.09829953203007,1
+routing,heuristic,0.725,25.641393900055846,1
+routing,knn,0.675,21.260022672404013,0
+routing,self_confidence,0.675,18.662237549257405,0
+routing,cascade,0.575,14.303314242287888,1
+combined_no_cache,always_small,0.625,3.05262082977736,1
+combined_no_cache,always_big,0.7321428571428571,35.97166259953623,0
+combined_no_cache,random,0.625,14.158901358899518,0
+combined_no_cache,heuristic,0.7857142857142857,22.240987119725364,1
+combined_no_cache,knn,0.7142857142857143,23.435234196393658,0
+combined_no_cache,self_confidence,0.7321428571428571,16.52120397883014,1
+combined_no_cache,cascade,0.6071428571428571,18.331784502745514,0
+combined,always_small + exact,0.625,2.495415237486928,1
+combined,always_big + exact,0.7321428571428571,32.69069680862386,0
+combined,random + exact,0.625,12.948035430732748,0
+combined,heuristic + exact,0.7857142857142857,21.421215234075913,1
+combined,knn + exact,0.7142857142857143,20.911991904251668,0
+combined,self_confidence + exact,0.7321428571428571,15.963998007575615,1
+combined,cascade + exact,0.6071428571428571,17.382979192829225,0

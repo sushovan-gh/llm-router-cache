@@ -1,0 +1,10 @@
+id,router,correct,used_big,cache_hit,latency_s,output,error,trace
+test_009_original,self_confidence,False,False,False,9.818330290028825,FINAL: 1300,,small
+test_009_paraphrase,self_confidence,False,True,False,24.279599533998407,"First, calculate 75 times 19 which equals 1425, then subtract 45. FINAL: 1380.",,small+big
+test_009_trap,self_confidence,True,True,False,58.175904513977,"First, calculate the product of 68 and 19, which is 1292. Then subtract 45 from 1292 to get 1247. 
+FINAL: 1247",,small+big
+test_008_original,self_confidence,True,False,False,0.6399380670045502,FINAL: 35,,small
+test_008_trap,self_confidence,True,False,False,6.360004081041552,FINAL: 17,,small
+test_008_paraphrase,self_confidence,True,False,False,97.36640679393895,FINAL: 35,,small
+test_013_original,self_confidence,True,True,False,108.74100047297543,"Felix initially has 85 books. He receives 3 boxes with 13 books each, adding \(3 \times 13 = 39\) books. So, he then has \(85 + 39 = 124\) books. He sells 12 books per day for 2 days, selling a total of \(12 \times 2 = 24\) books. Therefore, he has \(124 - 24 = 100\) books remaining. FINAL: 100",,small+big
+test_013_paraphrase,self_confidence,True,True,False,208.69510965497466,"Felix receives a total of 3 shipments * 13 books = 39 books. After receiving the shipments, he has 85 + 39 = 124 books. Over 2 days, 12 books are sold each day, so 2 * 12 = 24 books are sold. Therefore, 124 - 24 = 100 books remain. FINAL: 100",,small+big
