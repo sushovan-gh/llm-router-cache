@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import math
 import shutil
 from pathlib import Path
 
@@ -35,9 +36,18 @@ def test_published_results_replay_offline(tmp_path: Path) -> None:
     actual = read_rows(tmp_path / "requests.csv")
     assert len(actual) == len(expected)
     for a, e in zip(actual, expected, strict=True):
-        assert {k: v for k, v in a.items() if k != "latency_s"} == {
-            k: v for k, v in e.items() if k != "latency_s"
+        ignored = ("latency_s", "similarity")
+        assert {k: v for k, v in a.items() if k not in ignored} == {
+            k: v for k, v in e.items() if k not in ignored
         }
+        # CPU-specific vector math can change the last bits of a cosine similarity.
+        # Every routing and cache decision above must still match exactly.
+        if a["similarity"] == "" or e["similarity"] == "":
+            assert a["similarity"] == e["similarity"]
+        else:
+            assert math.isclose(
+                float(a["similarity"]), float(e["similarity"]), rel_tol=0.0, abs_tol=1e-12
+            )
     before = json.loads((published / "calibration.json").read_text())
     after = json.loads((tmp_path / "calibration.json").read_text())
     assert before == after
